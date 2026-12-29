@@ -1,0 +1,81 @@
+{
+  "price_rows": 11466389,
+  "days": 90,
+  "from": "2026-09-30",
+  "to": "2026-12-28",
+  "promotion_starts": 42017,
+  "repeat_share_pct": 26.9,
+  "average_over_chains_pct": {
+    "new_low": 72.1,
+    "same": 22.9,
+    "was_cheaper": 5.0,
+    "raised_first": 7.6
+  },
+  "first_in_30_days_pct": {
+    "new_low": 91.1,
+    "same": 7.7,
+    "was_cheaper": 1.2,
+    "raised_first": 2.8
+  },
+  "repeat_pct": {
+    "new_low": 23.1,
+    "same": 60.4,
+    "was_cheaper": 16.5,
+    "raised_first": 21.5
+  },
+  "by_chain_pct": {
+    "kaufland": {
+      "new_low": 68.7,
+      "same": 24.1,
+      "was_cheaper": 7.2,
+      "raised_first": 3.1
+    },
+    "konzum": {
+      "new_low": 50.3,
+      "same": 43.6,
+      "was_cheaper": 6.1,
+      "raised_first": 16.6
+    },
+    "lidl": {
+      "new_low": 80.1,
+      "same": 17.5,
+      "was_cheaper": 2.4,
+      "raised_first": 2.7
+    },
+    "plodine": {
+      "new_low": 70.1,
+      "same": 24.2,
+      "was_cheaper": 5.7,
+      "raised_first": 7.8
+    },
+    "spar": {
+      "new_low": 57.8,
+      "same": 33.9,
+      "was_cheaper": 8.3,
+      "raised_first": 10.5
+    },
+    "studenac": {
+      "new_low": 78.9,
+      "same": 16.1,
+      "was_cheaper": 5.0,
+      "raised_first": 9.1
+    },
+    "tommy": {
+      "new_low": 98.7,
+      "same": 1.0,
+      "was_cheaper": 0.3,
+      "raised_first": 3.5
+    }
+  },
+  "starts_by_chain": {
+    "kaufland": 9278,
+    "konzum": 4034,
+    "lidl": 753,
+    "plodine": 15387,
+    "spar": 4149,
+    "studenac": 1806,
+    "tommy": 6610
+  },
+  "declared_low_checked": 20347,
+  "declared_low_too_high": 305
+}
